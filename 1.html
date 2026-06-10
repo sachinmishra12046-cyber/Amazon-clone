@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+<header>
+    <div class="navbar">
+        <div class="nav-logo border">
+            <div class="logo">
+             <img src="images.png" alt="">
+            </div>
+        </div>
+        <div class="nav-address border">
+            <div class="address">
+             <p class="add-first">Deliver to</p>
+            <div class="add-icon">
+          <i class="fa-solid fa-location-dot" style="color: white;"></i>
+         <p class="add-sec">India</p>
+         </div>
+        </div>
+        </div>
+        <div class="nav-search border">
+            <select class="search-select">
+                <option>ALL</option>
+            </select>
+            <input placeholder="Search Amazon" class="search-input"> 
+            <div class="search-icon" onclick="searchProduct()">
+    <i class="fa-solid fa-magnifying-glass"></i>
+</div>
+        </div>
+        <div class="nav-signin border" onclick="window.location.href='login.html'">
+    <p><span>Hello, Sign in</span></p>
+    <p class="nav-second">Account & Lists</p>
+</div>
+        <div class="nav-return border"
+onclick="window.location.href='orders.html'">
+    <p><span>Returns</span></p>
+    <p class="nav-second">& Orders</p>
+</div>
+      <div class="nav-cart border" onclick="window.location.href='cart.html'">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <p>Cart <span id="cart-count">0</span></p>
+</div>   
+</div>
+</div>
+</div>
+<div class="panel">
+
+    <div class="panel-all">
+        <i class="fa-solid fa-bars"></i>
+        All
+    </div>
+    <div class="panel-options">
+<a href="deals.html">Today's Deals</a>
+<a href="service.html">Customer Service</a>
+<a href="registry.html">Registry</a>
+<a href="giftcards.html">Gift Cards</a>
+<a href="sell.html">Sell</a>
+    </div>
+    <div class="panel-deals">
+        Shop Deals in Electronics
+    </div>
+</div>
+</header>
+<div class="hero-section">
+
+    <div class="hero-message">
+        <p>
+        You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery.
+        <a href="https://www.amazon.in" target="_blank">Click here to go to amazon.in</a>
+        </p>
+    </div>
+</div>
+
+<div class="shop-section">
+    <div class="main-left">
+        <h1>Shop by Category</h1>
+        <p>Explore our different product categories</p>
+    </div>
+    <div class="main-right">
+
+</div>
+</div>
+ <div class="box">
+    <div class="box1">
+        <div class="box-content">
+            <h2>Health & Personal Care</h2>
+            <img src="h1.jpg" class="box1-img">
+            <p><a href="https://www.amazon.in/health-personal-care">See all</a></p>
+        </div>
+    </div>
+    <div class="box2">
+        <div class="box-content">
+            <h2>Electronics</h2>
+            <img src="h2.jpg" class="box2-img">
+            <p><a href="https://www.amazon.in/electronics">See all</a></p>
+        </div>
+    </div>
+    <div class="box3">
+        <div class="box-content">
+            <h2>Home & Kitchen</h2>
+            <img src="h3.jpg" class="box3-img">
+            <p><a href="https://www.amazon.in/home-kitchen">See all</a></p>
+        </div>
+    </div>
+    <div class="box4">
+        <div class="box-content">
+            <h2>Books</h2>
+            <img src="h4.jpg" class="box4-img">
+            <p><a href="https://www.amazon.in/books">See all</a></p>
+        </div>
+    </div>
+    <div class="box5">
+        <div class="box-content">
+            <h2>Fashion</h2>
+            <img src="h5.jpg" class="box1-img">
+            <p><a href="https://www.amazon.in/fashion">See all</a></p>
+        </div>
+    </div>
+    <div class="box6">
+        <div class="box-content">
+            <h2>Gaming</h2>
+            <img src="h6.jpg" class="box1-img">
+            <p><a href="https://www.amazon.in/gaming">See all</a></p>
+        </div>
+    </div>
+    <div class="box7">
+        <div class="box-content">
+            <h2>Beauty</h2>
+            <img src="h7.jpg" class="box1-img">
+            <p><a href="https://www.amazon.in/beauty">See all</a></p>
+        </div>
+    </div>
+    <div class="box8">
+        <div class="box-content">
+            <h2>Toys</h2>
+            <img src="h8.jpg" class="box1-img">
+            <p><a href="https://www.amazon.in/toys">See all</a></p>
+        </div>
+    </div>
+</div>
+</div>
+<footer>
+    <div class="footer-panel1">
+        Back to Top
+    </div>
+    <div class="footer-panel2">
+
+        <ul>
+            <p>Get to Know Us</p>
+            <a>About Us</a>
+            <a>Careers</a>
+            <a>Press Releases</a>
+        </ul>
+
+        <ul>
+            <p>Connect with Us</p>
+            <a href="https://www.facebook.com/AmazonIN/">Facebook</a>
+            <a href="https://twitter.com/AmazonIN">Twitter</a>
+            <a href="https://www.instagram.com/AmazonIN/">Instagram</a>
+        </ul>
+
+        <ul>
+            <p>Make Money with Us</p>
+            <a href="https://sell.amazon.in/">Sell on Amazon</a>
+            <a href="https://affiliate-program.amazon.in/">Affiliate Program</a>
+            <a href="https://advertising.amazon.in/">Advertise Products</a>
+        </ul>
+
+        <ul>
+            <p>Let Us Help You</p>
+            <a href="https://www.amazon.in/gp/help/customer/display.html">Your Account</a>
+            <a href="https://www.amazon.in/gp/returns/index.html">Returns Centre</a>
+            <a href="https://www.amazon.in/gp/help/customer/display.html">Help</a>
+        </ul>
+
+    </div>
+
+    <div class="footer-panel3">
+        Amazon Clone by Sachin Mishra. All rights reserved.
+    </div>
+</footer>
+<script src="1.js"></script>
+</body>
+</html>
